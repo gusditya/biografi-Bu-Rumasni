@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <title>Biografi Ni Wayan Rumasni S.Pd</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #eef1f5;
+            overflow-x: hidden;
+            font-family: "Poppins", sans-serif;
+        }
+
+        /* --- Navbar --- */
+        nav {
+            background-color: #f5f5f5de;
+            box-shadow: 3px -1px 10px 0px rgba(0, 0, 0, 0.18);
+            border: 1px solid rgb(222, 222, 222);
+            padding: 13px 20px;
+            position: fixed;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 55%;
+            max-width: 1000px;
+            border-radius: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            margin-top: 20px;
+            animation: slideDown 2s ease forwards;
+            z-index: 100;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translate(-50%, -40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translate(-50%, 0);
+            }
+        }
+
+        nav ul {
+            display: flex;
+            gap: 5px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            font-size: 11.5px;
+            color: rgb(122, 122, 122);
+            padding: 10px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #f382e2;
+        }
+
+        nav h2 {
+            padding-left: 20px;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        /* --- Hero --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            padding: 180px 20px 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-text {
+            max-width: 800px;
+        }
+
+        .text-pembuka {
+            color: #f382e2;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        .text-pembuka1 {
+            font-weight: 800;
+            padding-top: 10px;
+            font-size: clamp(28px, 4vw, 40px);
+        }
+
+        .typewriter-effect {
+            overflow: hidden;
+            border-right: 3px solid #000;
+            white-space: nowrap;
+            width: fit-content;
+            animation: typewriter 15s infinite, blink-caret 0.75s infinite;
+        }
+
+        @keyframes typewriter {
+
+            0%,
+            10% {
+                width: 0%;
+            }
+
+            40%,
+            50% {
+                width: 100%;
+            }
+
+            60%,
+            90% {
+                width: 0%;
+            }
+        }
+
+        @keyframes blink-caret {
+            50% {
+                border-color: transparent;
+            }
+        }
+
+        .text-pembuka2 {
+            color: #3c3c3c;
+            font-weight: 200;
+            padding: 13px 0 30px;
+            max-width: 450px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .button1 {
+            background-color: #f382e2;
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            border-radius: 40px;
+            padding: 10px 20px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .foto {
+            width: 300px;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: 0.5s;
+        }
+
+        .foto:hover {
+            transform: scale(1.03);
+        }
+
+        /* --- Bio Cards --- */
+        .card {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 70px 20px 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card-item {
+            background: white;
+            border: 2px solid rgb(223, 225, 233);
+            width: 260px;
+            height: 125px;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: -1px 5px 0px -2px #f382e2;
+            transition: 0.3s;
+        }
+
+        .card-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(243, 130, 226, 0.2);
+        }
+
+        .card-item i {
+            font-size: 27px;
+            color: #f382e2;
+            padding-left: 20px;
+            padding-bottom: 10px;
+        }
+
+        .text-card1 {
+            color: #6a6a6a;
+            font-size: 12px;
+            padding-left: 20px;
+        }
+
+        .text1-card1 {
+            color: #0c0c0c;
+            font-weight: 600;
+            font-size: 15px;
+            padding-left: 20px;
+        }
+
+        /* --- Section Hobi (Passion & Interest) --- */
+        .hobi-section {
+            padding: 80px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .hobi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 40px auto 0;
+        }
+
+        .hobi-card {
+            background: #f8f9fa;
+            padding: 40px 20px;
+            border-radius: 20px;
+            border: 1px solid #eee;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .hobi-card i {
+            font-size: 3rem;
+            color: #f382e2;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .hobi-card:hover {
+            background: #f382e2;
+            color: white;
+            transform: translateY(-10px);
+        }
+
+        .hobi-card:hover i {
+            color: white;
+        }
+
+        /* --- Timeline Perjalanan (Desain Yang Anda Sukai) --- */
+        .Perjalanan {
+            background: #fdfdfd;
+            padding: 80px 20px;
+        }
+
+        .timeline-wrapper {
+            position: relative;
+            max-width: 1000px;
+            margin: 50px auto;
+        }
+
+        .timeline-wrapper::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background: #f382e2;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 40px;
+        }
+
+        .timeline-content {
+            width: 45%;
+            padding: 25px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eee;
+            position: relative;
+        }
+
+        .timeline-dot {
+            width: 16px;
+            height: 16px;
+            background: #f382e2;
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            border: 3px solid white;
+        }
+
+        .timeline-year {
+            font-weight: 700;
+            color: #f382e2;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        /* --- Pendidikan --- */
+        .Pendidikan {
+            background-color: #eef1f5;
+            padding: 80px 20px;
+        }
+
+        .text-pendidikan {
+            font-weight: 800;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .list-pendidikan {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* --- Testimonial Siswa --- */
+        .testimonial-section {
+            background: linear-gradient(135deg, #fdf2fb 0%, #f0e6ff 100%);
+            padding: 80px 20px;
+        }
+
+        .testimonial-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .testimonial-header h5 {
+            color: #f382e2;
+            font-weight: 600;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .testimonial-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-top: 10px;
+            color: #1a1a2e;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+            border: 1px solid #f0e0f0;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(243, 130, 226, 0.15);
+        }
+
+        .testimonial-card::before {
+            content: '\201C';
+            font-size: 60px;
+            color: #f382e2;
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial-stars {
+            color: #f5c518;
+            font-size: 14px;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-text {
+            font-size: 13.5px;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-top: 1px solid #f0e0f0;
+            padding-top: 15px;
+        }
+
+        .testimonial-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f382e2, #a855f7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+
+        .testimonial-author-name {
+            font-weight: 600;
+            font-size: 14px;
+            color: #1a1a2e;
+        }
+
+        .testimonial-author-role {
+            font-size: 11px;
+            color: #999;
+        }
+
+        .testimonial-rating-summary {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .rating-big {
+            font-size: 48px;
+            font-weight: 800;
+            color: #1a1a2e;
+            line-height: 1;
+        }
+
+        .rating-stars-big {
+            color: #f5c518;
+            font-size: 22px;
+            letter-spacing: 3px;
+            margin: 8px 0;
+        }
+
+        .rating-count {
+            font-size: 13px;
+            color: #999;
+        }
+
+        .p-card {
+            background: white;
+            border: 2px solid #ddd;
+            width: 100%;
+            max-width: 350px;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .p-card:hover {
+            transform: translateY(-10px);
+            border-color: #f382e2;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .grisda {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .p-card:hover .grisda {
+            transform: scale(1.05);
+        }
+
+        /* --- Fakta Unik --- */
+        .masakecil {
+            background: white;
+            padding: 100px 20px;
+        }
+
+        .container-masakecil {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #fdfdfd;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border-left: 8px solid #f382e2;
+        }
+
+        .foto-masakecil {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .text-masakecil {
+            font-family: "Playfair Display", serif;
+            font-size: 32px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        /* --- Anggota Kelompok --- */
+        .text-anggota {
+            font-weight: 600;
+            font-size: 20px;
+            text-align: center;
+            padding: 70px 0 20px;
+            background-color: white;
+        }
+
+        .anggota-kelompok {
+            display: flex;
+            overflow-x: auto;
+            gap: 20px;
+            padding: 20px 10%;
+            background-color: white;
+            scrollbar-width: none;
+        }
+
+        .card-anggota {
+            background: white;
+            border: 2px solid #eee;
+            min-width: 300px;
+            height: 160px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: 0.3s;
+            flex-shrink: 0;
+        }
+
+        .card-anggota:hover {
+            border-color: #f382e2;
+            transform: translateY(-5px);
+        }
+
+        .foto-kelompok {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: linear-gradient(135deg, #12192a 0%, #1e2d4a 50%, #2a3d5e 100%);
+            padding: 60px 20px 30px;
+            color: white;
+            text-align: center;
+        }
+
+        footer h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        footer h4 {
+            font-size: 13px;
+            opacity: 0.8;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+
+        .footer-social a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 500;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            background: #f382e2;
+            border-color: #f382e2;
+            transform: translateY(-3px);
+        }
+
+        .footer-social a i {
+            font-size: 16px;
+        }
+
+        .footer-divider {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #f382e2, transparent);
+            margin: 25px auto;
+        }
+
+        @media (max-width: 850px) {
+            nav {
+                width: 90%;
+                flex-direction: column;
+                height: auto;
+                padding: 15px;
+            }
+
+            .timeline-wrapper::before {
+                left: 20px;
+            }
+
+            .timeline-dot {
+                left: 20px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                flex-direction: row;
+            }
+
+            .timeline-content {
+                width: 85%;
+                margin-left: 40px;
+                text-align: left;
+            }
+
+            .container-masakecil {
+                flex-direction: column;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h2>Bu Rumasni</h2>
+        <ul>
+            <li><a href="#">Profil</a></li>
+            <li><a href="#perjalanan">Perjalanan</a></li>
+            <li><a href="#pendidikan">Pendidikan</a></li>
+            <li><a href="#hobi">Hobi</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h5 class="text-pembuka">PROFIL PENDIDIK</h5>
+            <h1 class="text-pembuka1 typewriter-effect">Ni Wayan Rumasni, S.Pd., M.Pd</h1>
+            <h4 class="text-pembuka2">Seorang pendidik berdedikasi di SMK TI Bali Global Denpasar yang dikenal dengan
+                pendekatan sastra yang humanis.</h4>
+            <a href="#masa-kecil" class="button1">Jelajahi Biografi</a>
+        </div>
+        <img src="assets/guru.png" class="foto" data-aos="fade-left" />
+    </div>
+
+    <!-- Info Cards -->
+    <div class="card" data-aos="fade-up">
+        <div class="card-item"><i class="fa-solid fa-book-open"></i>
+            <h5 class="text-card1">Nama Lahir</h5>
+            <h3 class="text1-card1">Ni Wayan Rumasni</h3>
+        </div>
+        <div class="card-item"><i class="fa-solid fa-calendar-days"></i>
+            <h5 class="text-card1">Tahun Lahir</h5>
+            <h3 class="text1-card1">9 Desember 1970</h3>
+        </div>
+        <div class="card-item"><i class="fa-solid fa-location-dot"></i>
+            <h5 class="text-card1">Tempat Lahir</h5>
+            <h3 class="text1-card1">Tabanan</h3>
+        </div>
+        <div class="card-item"><i class="fa-solid fa-user-tie"></i>
+            <h5 class="text-card1">Jabatan</h5>
+            <h3 class="text1-card1">Kepala Perpustakaan</h3>
+        </div>
+    </div>
+
+    <!-- Section Hobi -->
+    <section class="hobi-section" id="hobi">
+        <h5 style="color: #f382e2; font-weight: 600; letter-spacing: 2px;">PASSION & INTEREST</h5>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-top: 10px;">Hobi & Antusiasme</h2>
+        <div class="hobi-grid">
+            <div class="hobi-card" data-aos="zoom-in">
+                <i class="fa-solid fa-book-open-reader"></i>
+                <h3>Sastra Indonesia</h3>
+                <p style="font-size: 13px; color: #666;">Menyelami keindahan kata dalam puisi dan prosa Bahasa
+                    Indonesia.</p>
+            </div>
+            <div class="hobi-card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-microphone-lines"></i>
+                <h3>Bercerita</h3>
+                <p style="font-size: 13px; color: #666;">Menyampaikan pesan moral melalui storytelling yang inspiratif.
+                </p>
+            </div>
+            <div class="hobi-card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-plane-departure"></i>
+                <h3>Travelling</h3>
+                <p style="font-size: 13px; color: #666;">Mencari inspirasi baru melalui perjalanan ke berbagai tempat
+                    budaya.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Perjalanan (Timeline Kanan-Kiri) -->
+    <section class="Perjalanan" id="perjalanan">
+        <h5 style="text-align:center; color: #f382e2; font-weight: 600; letter-spacing: 2px;">EDUCATION JOURNEY</h5>
+        <h2
+            style="text-align:center; font-family: 'Playfair Display', serif; font-size:2.2rem; margin-top:10px; margin-bottom:50px;">
+            Perjalanan Pendidikan</h2>
+        <div class="timeline-wrapper">
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-content">
+                    <span class="timeline-year">Masa SD</span>
+                    <h4 style="color:#f382e2">SD di Tabanan</h4>
+                    <p style="font-size: 12px; color: #666;">Menempuh pendidikan dasar di tanah kelahirannya, Tabanan,
+                        Bali.</p>
+                </div>
+                <div class="timeline-dot"></div>
+                <div style="width:45%"></div>
+            </div>
+            <div class="timeline-item" data-aos="fade-left">
+                <div style="width:45%"></div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">Masa SMP</span>
+                    <h4 style="color:#f382e2">SMP PGRI 2 Denpasar</h4>
+                    <p style="font-size: 12px; color: #666;">Melanjutkan pendidikan menengah pertama di Denpasar.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-content">
+                    <span class="timeline-year">Masa SMA</span>
+                    <h4 style="color:#f382e2">SMA Wira Bhakti Denpasar</h4>
+                    <p style="font-size: 12px; color: #666;">Menyelesaikan masa sekolah menengah atas dengan penuh
+                        semangat.</p>
+                </div>
+                <div class="timeline-dot"></div>
+                <div style="width:45%"></div>
+            </div>
+            <div class="timeline-item" data-aos="fade-left">
+                <div style="width:45%"></div>
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-year">Kuliah S1 & S2</span>
+                    <h4 style="color:#f382e2">Universitas Undiksha</h4>
+                    <p style="font-size: 12px; color: #666;">Meraih gelar sarjana dan magister sastra Indonesia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pendidikan -->
+    <section class="Pendidikan" id="pendidikan">
+        <h3 class="text-pendidikan">Institusi Pendidikan</h3>
+        <div class="list-pendidikan">
+            <div class="p-card" data-aos="fade-up">
+                <img src="assets/grisda.png" class="grisda" />
+                <h3 style="padding:15px 20px 5px; font-size:16px;">SMP PGRI 2 Denpasar</h3>
+                <p style="padding:0 20px 20px; font-size:12px; color:#666;">Tempat beliau menimba ilmu di masa remaja.
+                </p>
+            </div>
+            <div class="p-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/wirabhakti.png" class="grisda" />
+                <h3 style="padding:15px 20px 5px; font-size:16px;">SMA Wira Bhakti Denpasar</h3>
+                <p style="padding:0 20px 20px; font-size:12px; color:#666;">Masa sekolah menengah yang penuh kenangan.
+                </p>
+            </div>
+            <div class="p-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/undiksha.png" class="grisda" />
+                <h3 style="padding:15px 20px 5px; font-size:16px;">Universitas Undiksha</h3>
+                <p style="padding:0 20px 20px; font-size:12px; color:#666;">Pusat studi akademik S1 dan S2 Sastra.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Fakta Unik -->
+    <section class="masakecil" id="masa-kecil">
+        <div class="container-masakecil" data-aos="zoom-in">
+            <img src="assets/sastra.png" class="foto-masakecil" />
+            <div style="max-width: 500px;">
+                <h3 class="text-masakecil">Fakta Unik: Hobi Jadi Profesi</h3>
+                <p style="font-size: 15px; color: #555; line-height: 1.8;">
+                    Sejak kecil, Ibu Rumasni mencintai dunia sastra. Inspirasi terbesarnya adalah guru Bahasa
+                    Indonesianya yang memicu mimpinya menjadi pendidik sukses dan kini menjabat sebagai Kepala
+                    Perpustakaan SMK TI Bali Global Denpasar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pendapat Siswa -->
+    <section class="testimonial-section" id="testimonial">
+        <div class="testimonial-header" data-aos="fade-up">
+            <h5>PENDAPAT SISWA</h5>
+            <h2>Apa Kata Mereka?</h2>
+        </div>
+        <div class="testimonial-rating-summary" data-aos="fade-up">
+            <div class="rating-big">4.9</div>
+            <div class="rating-stars-big">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="rating-count">Dari puluhan siswa yang pernah diajar</div>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Bu Rumasni adalah guru yang sangat sabar dan penuh perhatian. Beliau selalu
+                    memotivasi kami untuk terus belajar dan tidak pernah menyerah. Cara mengajarnya sangat menyenangkan
+                    dan mudah dipahami."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">A</div>
+                    <div>
+                        <div class="testimonial-author-name">Ngakan Putu Satria Dewangga</div>
+                        <div class="testimonial-author-role">Siswa Kelas XI RPL 5</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Saya sangat terinspirasi oleh Bu Rumasni. Beliau mengajarkan sastra dengan
+                    cara yang hidup dan penuh makna. Berkat beliau, saya jadi mencintai dunia literasi dan rajin membaca
+                    buku."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">D</div>
+                    <div>
+                        <div class="testimonial-author-name">Nararya Putra Winangun</div>
+                        <div class="testimonial-author-role">Siswa Kelas XI RPL 5</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="testimonial-text">"Bu Rumasni bukan hanya sekedar guru, tapi juga sosok ibu di sekolah. Beliau
+                    selalu mendengarkan keluh kesah kami dan memberikan nasihat yang bijaksana. Perpustakaan jadi tempat
+                    favorit kami."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">K</div>
+                    <div>
+                        <div class="testimonial-author-name">Nandika Haresvara Paryana</div>
+                        <div class="testimonial-author-role">Siswa Kelas XI RPL 5</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anggota Kelompok (Lengkap 5 Orang) -->
+    <section>
+        <h1 class="text-anggota">ANGGOTA KELOMPOK</h1>
+        <div class="anggota-kelompok">
+            <div class="card-anggota">
+                <img src="assets/foto-siswa/justin.jpeg" class="foto-kelompok" />
+                <h4 class="nama-anggota">Lionel Justin Setiawan</h4>
+                <p style="font-size: 11px; color: #777;">Ketua Kelompok</p>
+            </div>
+            <div class="card-anggota">
+                <img src="assets/foto-siswa/agus.png" class="foto-kelompok" />
+                <h4 class="nama-anggota">I Wayan Agus Aditya</h4>
+                <p style="font-size: 11px; color: #777;">Anggota</p>
+            </div>
+            <div class="card-anggota">
+                <img src="assets/foto-siswa/nicolas.jpg" class="foto-kelompok" />
+                <h4 class="nama-anggota">Nicolas Galung Putra</h4>
+                <p style="font-size: 11px; color: #777;">Anggota</p>
+            </div>
+            <div class="card-anggota">
+                <img src="assets/foto-siswa/putra.jpg" class="foto-kelompok" />
+                <h4 class="nama-anggota">I Kadek Putra Suryawan</h4>
+                <p style="font-size: 11px; color: #777;">Anggota</p>
+            </div>
+            <div class="card-anggota">
+                <img src="assets/foto-siswa/albin.png" class="foto-kelompok" />
+                <h4 class="nama-anggota">Albin Ivandito</h4>
+                <p style="font-size: 11px; color: #777;">Anggota</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>Biografi Ni Wayan Rumasni, M.Pd</h2>
+        <h4>Mendedikasikan hidupnya untuk literasi di SMK TI Bali Global Denpasar.</h4>
+        <div class="footer-social">
+            <a href="https://wa.me/6285737006797" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> 085737006797
+            </a>
+            <a href="https://instagram.com/wayanrumasni" target="_blank">
+                <i class="fa-brands fa-instagram"></i> @wayanrumasni
+            </a>
+            <a href="https://facebook.com/wayan.rumasni" target="_blank">
+                <i class="fa-brands fa-facebook"></i> Wayan Rumasni
+            </a>
+        </div>
+        <div class="footer-divider"></div>
+        <h5 style="margin-top: 15px; opacity: 0.5; font-size: 11px;">© 2026 Biografi Ni Wayan Rumasni</h5>
+    </footer>
+
+    <script>
+        AOS.init({ once: true, duration: 1000, offset: 100 });
+    </script>
+</body>
+
+</html>
